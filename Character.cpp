@@ -27,7 +27,7 @@ void Character::attack(Character &target)
 }
 void Character::showhealth()
 {
-    cout << name << ": " << health << " HP" << endl;
+    cout << name << " : " << health << " HP" << endl;
 }
 
 string Character::getname()

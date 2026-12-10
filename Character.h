@@ -14,7 +14,7 @@ public:
     
         void takedamage(int amount);
         void attack(Character & target);
-        virtual void specialattack(Character & target) = 0;
+        virtual void specialattack(Character & target) = 0 ;
         void showhealth();
 
         bool isalive();

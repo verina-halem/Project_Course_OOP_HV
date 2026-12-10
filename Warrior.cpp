@@ -8,6 +8,6 @@ void Warrior::specialattack(Character& target) {
     int damage = attackPower * 3 - target.getdefense();
     if (damage < 1) damage = 1;
     target.takedamage(damage);
-    cout << name << " uses  its special power on " << target.getname()
+    cout << name << " uses its special power on " << target.getname()
          << " for " << damage << " damage." << endl;
 }
